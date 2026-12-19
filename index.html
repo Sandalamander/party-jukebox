@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Party-Jukebox</title>
+  <meta name="description" content="Privates Hobbyprojekt: eine Jukebox für den Raspberry Pi, bei der Partygäste per QR-Code Musik wünschen.">
+  <style>
+    :root { color-scheme: light dark; --bg: #faf8f4; --text: #23201c; --muted: #655f56; --line: #ddd6ca; --link: #9a3412; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #1b1917; --text: #f1ede6; --muted: #b3aa9e; --line: #3b3631; --link: #fdba74; }
+    }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1.0625rem/1.6 system-ui, sans-serif; }
+    main { max-width: 38rem; margin: 0 auto; padding: 4rem 1.25rem; }
+    h1 { font-size: 2.25rem; line-height: 1.2; margin: 0 0 1rem; }
+    h2 { font-size: 1.25rem; margin: 2.5rem 0 .5rem; }
+    a { color: var(--link); }
+    footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9375rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Party-Jukebox</h1>
+    <p>Eine Jukebox für private Feiern, die auf einem Raspberry Pi läuft. Gäste scannen einen QR-Code und wünschen sich Songs direkt am Handy. Die App reiht die Wünsche so ein, dass sie zum laufenden Programm passen.</p>
+    <p>Das Projekt ist ein privates, nicht kommerzielles Hobbyprojekt und befindet sich im Aufbau.</p>
+
+    <h2>Musikdaten</h2>
+    <p>Angaben zu Tempo und Tonart der Songs stammen von <a href="https://getsongbpm.com">GetSongBPM.com</a>.</p>
+
+    <h2 lang="en">In English</h2>
+    <p lang="en">Party-Jukebox is a private, non-commercial hobby project for the Raspberry Pi. Party guests request songs on their phones, and the app finds a fitting place for them in the queue. Song tempo and key data is provided by <a href="https://getsongbpm.com">GetSongBPM.com</a>.</p>
+
+    <footer>Song-Daten: <a href="https://getsongbpm.com">GetSongBPM.com</a></footer>
+  </main>
+</body>
+</html>
